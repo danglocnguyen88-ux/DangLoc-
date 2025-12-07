@@ -1,0 +1,22 @@
+local library = loadstring(game:HttpGet("https://raw.githubusercontent.com/DangLoc/BloxFruit/refs/heads/main/Main.lua"))()
+
+local = library:CreateWindow{(
+Title = "DangLoc"
+Key = {
+        KeySystem = false,
+        Title = "Mã Khoá",
+        Description = "",
+        KeyLink = "",
+        Keys = {"09112010"},
+        Notifi = {
+        Notifications = true,
+        CorrectKey = "Running the Script...",
+        Incorrectkey = "Óc chó",
+        CopyKeyLink = "Copied to Clipboard" }}
+        
+Image = "http://www.roblox.com/asset/?id=83190276951914",
+Size = {60, 60},
+Color = Color3.fromRGB(0, 0, 0),
+Corner = true,
+Stroke = true,
+StrokeColor = Color3.fromRGB(255, 0, 0) )}
